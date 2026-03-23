@@ -16,5 +16,5 @@ def kb_main_menu():
 
     return keyboard.as_markup(
         resize_keyboard = True,
-        one_time_keyboard = False,
+        one_time_keyboard = True,
     )
