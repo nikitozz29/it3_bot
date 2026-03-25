@@ -4,6 +4,7 @@ from aiogram.filters import Command
 from aiogram.enums import ChatAction
 
 from keyboards.reply_kb import kb_main_menu
+from keyboards.inline_kb import ikb_next_random
 from cls.deep_seek import DeepSeek, DeepSeekMessage
 from resources import resource
 
@@ -36,4 +37,5 @@ async def random_handler(message: Message, bot: Bot):
         chat_id=message.from_user.id,
         photo=resource.images['random'],
         caption=response,
+        reply_markup=ikb_next_random(),
     )
